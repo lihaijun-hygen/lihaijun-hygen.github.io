@@ -2,7 +2,7 @@
 
 <ol reversed style="list-style-type: decimal;">
         <li style="text-align: justify;">
-        <strong>H. Li</strong>, M. J. Schlosser, Combinatorial proofs and refinements of three triple sums of Wei, Yu and Ruan (2026). 
+        <strong>H. Li</strong>, M.J. Schlosser, Combinatorial proofs and refinements of three triple sums of Wei, Yu and Ruan (2026). 
         <a href="https://arxiv.org/abs/2610.35234v1" style="text-decoration: none;">[arXiv]</a>
     </li>
         <li style="text-align: justify;">
