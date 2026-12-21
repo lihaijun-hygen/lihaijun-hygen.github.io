@@ -5,7 +5,6 @@
         <strong>H. Li</strong> and Michael J. Schlosser, Combinatorial proofs and refinements of three triple sums of Wei, Yu and Ruan (2026). 
         <a href="https://arxiv.org/abs/2610.35234v1" style="text-decoration: none;">[arXiv]</a>
     </li>
-<ol reversed style="list-style-type: decimal;">
         <li style="text-align: justify;">
         <strong>H. Li</strong>, Combinatorial decompositions of strict partitions and multi-sum Rogers-Ramanujan type identities (2026). 
         <a href="https://arxiv.org/abs/2610.35234v1" style="text-decoration: none;">[arXiv]</a>
