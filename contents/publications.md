@@ -2,7 +2,7 @@
 
 <ol reversed style="list-style-type: decimal;">
         <li style="text-align: justify;">
-        <strong>H. Li</strong> and Michael J. Schlosser, Combinatorial proofs and refinements of three triple sums of Wei, Yu and Ruan (2026). 
+        <strong>H. Li</strong>, M. J. Schlosser, Combinatorial proofs and refinements of three triple sums of Wei, Yu and Ruan (2026). 
         <a href="https://arxiv.org/abs/2610.35234v1" style="text-decoration: none;">[arXiv]</a>
     </li>
         <li style="text-align: justify;">
@@ -10,7 +10,7 @@
         <a href="https://arxiv.org/abs/2610.35234v1" style="text-decoration: none;">[arXiv]</a>
     </li>
        <li style="text-align: justify;">
-        <strong>H. Li</strong> and C. Wang, Two companion q-series identities and their combinatorics (2026). 
+        <strong>H. Li</strong>, C. Wang, Two companion q-series identities and their combinatorics (2026). 
         <a href="https://arxiv.org/abs/2610.19956v1" style="text-decoration: none;">[arXiv]</a>
     </li>
        <li style="text-align: justify;">
@@ -22,7 +22,7 @@
         <a href="https://doi.org/10.48550/arXiv.2606.25866" style="text-decoration: none;">[arXiv]</a>
     </li>
      <li style="text-align: justify;">
-        Q. Fang, S. Fu, S. Kitaev, <strong>H. Li</strong>, X. Su and Z. Sun, On mesh patterns of short length: Equidistribution and enumeration (2026). 
+        Q. Fang, S. Fu, S. Kitaev, <strong>H. Li</strong>, X. Su, Z. Sun, On mesh patterns of short length: Equidistribution and enumeration (2026). 
         <a href="https://doi.org/10.48550/arXiv.2606.14367" style="text-decoration: none;">[arXiv]</a>
     </li>
      <li style="text-align: justify;">
