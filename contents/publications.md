@@ -2,8 +2,14 @@
 
 <ol reversed style="list-style-type: decimal;">
         <li style="text-align: justify;">
+        <strong>H. Li</strong>, Proof of a conjecture on missing integers in overpartition k-tuples (2026). 
+        <a href="https://doi.org/10.48550/arXiv.2612.39719" style="text-decoration: none;">[arXiv]
+</a>
+    </li>
+        <li style="text-align: justify;">
         <strong>H. Li</strong>, M.J. Schlosser, Combinatorial proofs and refinements of three triple sums of Wei, Yu and Ruan (2026). 
-        <a href="https://doi.org/10.48550/arXiv.2612.07805" style="text-decoration: none;">[arXiv]</a>
+        <a href="https://doi.org/10.48550/arXiv.2612.07805" style="text-decoration: none;">[arXiv]
+</a>
     </li>
         <li style="text-align: justify;">
         <strong>H. Li</strong>, Combinatorial decompositions of strict partitions and multi-sum Rogers-Ramanujan type identities (2026). 
