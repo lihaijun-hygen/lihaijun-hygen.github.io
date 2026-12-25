@@ -14,11 +14,11 @@ Email: lihaijun@cqu.edu.cn, lihaijune@163.com
 <ul style="list-style-type: disc; padding-left: 20px;">
   <li style="text-align: justify;">
     Visiting Doctoral Student in Mathematics, University of Vienna,
-    Oct 2026–present. Host supervisor: <strong>Michael J. Schlosser</strong>.
+    Oct 2026–present. Host supervisor: Prof. <strong>Michael J. Schlosser</strong>.
   </li>
   <li style="text-align: justify;">
     Doctoral Student in Mathematics, Chongqing University,
-    Feb 2025–present. Doctoral advisor: <strong>Shishuo Fu</strong>.
+    Feb 2025–present. Doctoral advisor: Prof. <strong>Shishuo Fu</strong>.
   </li>
   <li style="text-align: justify;">
     Master’s studies in Mathematics, Chongqing University,
