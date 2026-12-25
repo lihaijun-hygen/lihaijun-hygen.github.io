@@ -85,4 +85,6 @@
     </li>
 </ol>
 
-<p style="text-align: justify;"><em>* Corresponding author. Publications are listed in alphabetical order.</em></p>
+<p style="text-align: justify;">
+  <em>* denotes a corresponding author. On coauthored papers, authors are listed in alphabetical order by surname.</em>
+</p>
