@@ -1,13 +1,13 @@
 #### TALKS
 
-<ul>
+<ol reversed style="list-style-type: decimal;">
   <li style="text-align: justify;">
     <strong>Sequences of odd length in strict partitions.</strong>
     Contributed talk (15 minutes), The 11th National Combinatorics and
     Graph Theory Conference（第十一届全国组合数学与图论大会）,
     Shandong University, Qingdao, Shandong, China, September 19–22, 2024.
   </li>
-</ul>
+</ol>
 
 #### CONFERENCES ATTENDED
 
