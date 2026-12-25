@@ -32,6 +32,16 @@ Email: lihaijun@cqu.edu.cn, lihaijune@163.com
   </li>
 </ul>
 
+#### ACADEMIC SERVICE
+
+<ul style="list-style-type: disc; padding-left: 20px;">
+  <li style="text-align: justify;">
+    <strong>Journal refereeing:</strong>
+    <em>Annals of Combinatorics</em>,
+    <em>Journal of Algebraic Combinatorics</em>, and
+    <em>The Ramanujan Journal</em>.
+  </li>
+</ul>
 
 
 
