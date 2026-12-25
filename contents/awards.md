@@ -1,5 +1,10 @@
 <ol reversed style="list-style-type: decimal;">
   <li style="text-align: justify;">
+  Zhi Xing Huan Yu International Exchange Scholarship（“知行寰宇”出国交流奖学金）,
+  Chongqing University, 2026.
+  Awarded to support a one-year doctoral research visit to the University of Vienna, Austria.
+</li>
+  <li style="text-align: justify;">
     Graduate Academic Scholarship (Grade A)（研究生A等学业奖学金）,
     Chongqing University, awarded annually from 2022 to 2026.
   </li>
