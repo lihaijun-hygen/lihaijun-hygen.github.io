@@ -19,24 +19,27 @@ Email: lihaijun@cqu.edu.cn, lihaijune@163.com
 
 <ul style="list-style-type: disc; padding-left: 20px;">
   <li style="text-align: justify;">
-    Visiting Doctoral Student in Mathematics, University of Vienna,
-    Oct 2026–present. Host supervisor: Prof. <strong>Michael J. Schlosser</strong>.
+    2026/10–present, Visiting Doctoral Student in Mathematics,
+    Faculty of Mathematics, University of Vienna, Vienna, Austria.
+    Host supervisor: Prof. <strong>Michael J. Schlosser</strong>.
   </li>
   <li style="text-align: justify;">
-    Doctoral Student in Mathematics, Chongqing University,
-    Feb 2025–present. Doctoral advisor: Prof. <strong>Shishuo Fu</strong>.
+    2025/02–present, Doctoral Student in Mathematics,
+    College of Mathematics and Statistics, Chongqing University, Chongqing, China.
+    Doctoral advisor: Prof. <strong>Shishuo Fu</strong>.
   </li>
   <li style="text-align: justify;">
-    Master’s studies in Mathematics, Chongqing University,
-    from Sep 2022. Approved to transfer to the doctoral program
-    in Dec 2024 through the integrated master’s–doctoral track;
-    no master’s degree awarded.
+    From 2022/09, Master’s studies in Mathematics,
+    College of Mathematics and Statistics, Chongqing University, Chongqing, China.
+    Approved to transfer to the doctoral program in 2024/12 through the
+    integrated master’s–doctoral track; no master’s degree was awarded.
   </li>
   <li style="text-align: justify;">
-    B.S. in Mathematics and Applied Mathematics, Chongqing University,
-    Sep 2018–Jun 2022.
+    2018/09–2022/06, B.S. in Mathematics and Applied Mathematics,
+    College of Mathematics and Statistics, Chongqing University, Chongqing, China.
   </li>
 </ul>
+
 
 
 
