@@ -1,11 +1,29 @@
 <ol reversed style="list-style-type: decimal;">
-    <li style="text-align: justify;">
-     The 11th Chinese National College Students Mathematics Competition (第十一届全国大学生数学竞赛), Mathematics Category, Final Round: Second Prize, Chinese Mathematical Society, April 2021.
-    </li>
   <li style="text-align: justify;">
-     Mathematical Contest In Modeling / The Interdisciplinary Contest in Modeling, Meritorious Winner, COMAP, 2021.
-    </li>
+    Graduate Academic Scholarship (Grade A)（研究生A等学业奖学金）,
+    Chongqing University, awarded annually from 2022 to 2026.
+  </li>
   <li style="text-align: justify;">
-     Mathematical Contest In Modeling / The Interdisciplinary Contest in Modeling, Honorable Mention, COMAP, 2020.
-    </li>
+    Graduate Admission Scholarship（研究生推免入学奖学金）,
+    Chongqing University, 2022.
+  </li>
+  <li style="text-align: justify;">
+    Second Prize, Mathematics Category, Final Round,
+    the 11th Chinese National College Students Mathematics Competition
+    （第十一届全国大学生数学竞赛数学类决赛二等奖）,
+    Chinese Mathematical Society, April 2021.
+  </li>
+  <li style="text-align: justify;">
+    Meritorious Winner, Mathematical Contest in Modeling /
+    Interdisciplinary Contest in Modeling (MCM/ICM)
+    （美国大学生数学建模竞赛 M 奖）,
+    COMAP, 2021.
+  </li>
+  <li style="text-align: justify;">
+    Honorable Mention, Mathematical Contest in Modeling /
+    Interdisciplinary Contest in Modeling (MCM/ICM)
+    （美国大学生数学建模竞赛 H 奖）,
+    COMAP, 2020.
+  </li>
 </ol>
+
