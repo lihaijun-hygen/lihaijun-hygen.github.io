@@ -14,11 +14,11 @@ Email: lihaijun@cqu.edu.cn, lihaijune@163.com
 <ul style="list-style-type: disc; padding-left: 20px;">
   <li style="text-align: justify;">
     Visiting Doctoral Student in Mathematics, University of Vienna,
-    Oct 2026–present. Host supervisor: Michael J. Schlosser.
+    Oct 2026–present. Host supervisor: <strong>Michael J. Schlosser</strong>.
   </li>
   <li style="text-align: justify;">
     Doctoral Student in Mathematics, Chongqing University,
-    Feb 2025–present. Doctoral advisor: Shishuo Fu.
+    Feb 2025–present. Doctoral advisor: <strong>Shishuo Fu</strong>.
   </li>
   <li style="text-align: justify;">
     Master’s studies in Mathematics, Chongqing University,
@@ -32,6 +32,13 @@ Email: lihaijun@cqu.edu.cn, lihaijune@163.com
   </li>
 </ul>
 
+
+
+#### RESEARCH INTERESTS
+<div style="text-align: justify; margin-bottom: 10px;">
+Combinatorics <a href="https://msc2020.org/MSC_2020.pdf" style="text-decoration: none;">[05A05, 05A15, 05A17, 05A19]</a>; Number Theory <a href="https://msc2020.org/MSC_2020.pdf" style="text-decoration: none;">[11P81, 11P82, 11P83, 11P84]</a>; Special Functions <a href="https://msc2020.org/MSC_2020.pdf" style="text-decoration: none;">[33D15, 33D67, 33D70, 33E05]</a>.
+</div>
+
 #### ACADEMIC SERVICE
 
 <ul style="list-style-type: disc; padding-left: 20px;">
@@ -42,10 +49,3 @@ Email: lihaijun@cqu.edu.cn, lihaijune@163.com
     <em>The Ramanujan Journal</em>.
   </li>
 </ul>
-
-
-
-#### RESEARCH INTERESTS
-<div style="text-align: justify; margin-bottom: 10px;">
-Combinatorics <a href="https://msc2020.org/MSC_2020.pdf" style="text-decoration: none;">[05A05, 05A15, 05A17, 05A19]</a>; Number Theory <a href="https://msc2020.org/MSC_2020.pdf" style="text-decoration: none;">[11P81, 11P82, 11P83, 11P84]</a>; Special Functions <a href="https://msc2020.org/MSC_2020.pdf" style="text-decoration: none;">[33D15, 33D67, 33D70, 33E05]</a>.
-</div>
