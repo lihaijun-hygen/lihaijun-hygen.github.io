@@ -1,8 +1,14 @@
 [![MathSciNet](https://img.shields.io/badge/MathSciNet-1678181-005A9C?logo=github&logoColor=blue)](https://mathscinet.ams.org/mathscinet/author?authorId=1678181) [![ORCID ID](https://img.shields.io/badge/ORCID-0000--0002--8747--0237-yellow?logo=orcid)](https://orcid.org/0000-0002-8747-0237)
 
 <div style="text-align: justify; margin-bottom: 10px;">
-I am currently a Ph.D. student at the College of Mathematics and Statistics, Chongqing University, China.
+  I am a Ph.D. student at the College of Mathematics and Statistics,
+  Chongqing University, China, advised by Prof. Shishuo Fu.
+  I am currently a visiting doctoral student at the University of Vienna,
+  where I work with Prof. Michael J. Schlosser.
+  My research focuses on enumerative combinatorics, particularly integer
+  partitions, <em>q</em>-series, and combinatorial proofs of Rogers–Ramanujan-type identities.
 </div>
+
 
 #### CONTACT
 <div style="text-align: justify; margin-bottom: 10px;">
