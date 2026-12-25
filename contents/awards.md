@@ -2,7 +2,9 @@
   <li style="text-align: justify;">
   Zhi Xing Huan Yu International Exchange Scholarship（“知行寰宇”出国交流奖学金）,
   Chongqing University, 2026.
-  Awarded to support a one-year doctoral research visit to the University of Vienna, Austria.
+  Institutional full-scholarship support awarded through the university's internal selection,
+  covering international round-trip airfare and a monthly living allowance (including insurance)
+  for a 12-month research visit as a Visiting PhD Student at the University of Vienna, Austria.
 </li>
   <li style="text-align: justify;">
     Graduate Academic Scholarship (Grade A)（研究生A等学业奖学金）,
