@@ -11,20 +11,27 @@ Email: lihaijun@cqu.edu.cn, lihaijune@163.com
 
 #### EDUCATION
 
-<ol reversed style="list-style-type: disc; padding-left: 20px;">
-    <li style="text-align: justify;">
-    Visiting Ph.D., Mathematics, University of Vienna, 2026.10—present.
-    </li>
-    <li style="text-align: justify;">
-      Ph.D., Mathematics, Chongqing University, 2025.2—present.
-    </li>
-    <li style="text-align: justify;">
-      M.S., Mathematics, Chongqing University, 2022.9—2024.12.
-    </li>
-    <li style="text-align: justify;">
-      B.S., Mathematics and Applied Mathematics, Chongqing University, 2018.9—2022.6.
-    </li>
-</ol>
+<ul style="list-style-type: disc; padding-left: 20px;">
+  <li>
+    Visiting Doctoral Student in Mathematics, University of Vienna,
+    Oct 2026–present.
+  </li>
+  <li>
+    Doctoral Student in Mathematics, Chongqing University,
+    Feb 2025–present.
+  </li>
+  <li>
+    Master’s studies in Mathematics, Chongqing University,
+    from Sep 2022. Approved to transfer to the doctoral program
+    in Dec 2024 through the integrated master’s–doctoral track;
+    no master’s degree awarded.
+  </li>
+  <li>
+    B.S. in Mathematics and Applied Mathematics, Chongqing University,
+    Sep 2018–Jun 2022.
+  </li>
+</ul>
+
 
 #### RESEARCH INTERESTS
 <div style="text-align: justify; margin-bottom: 10px;">
